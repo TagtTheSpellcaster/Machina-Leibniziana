@@ -37,8 +37,6 @@ I testi storici sono sintesi da fonti secondarie elencate nella scheda «Storia�
 
 ## Licenza
 
-Copyright © Alessandro Valli.
-
 Questo programma è software libero: è distribuito secondo i termini della **GNU Affero General Public License, versione 3 o successiva** (AGPL-3.0-or-later). Chi lo modifica e lo rende disponibile agli utenti tramite una rete deve offrire loro anche i sorgenti modificati. Il testo completo è nel file `LICENSE` e su <https://www.gnu.org/licenses/agpl-3.0.html>.
 
 Il programma è distribuito senza alcuna garanzia.
