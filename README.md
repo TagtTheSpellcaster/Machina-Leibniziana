@@ -3,7 +3,9 @@
 Emulatore didattico della **calcolatrice di Leibniz** (*Stepped Reckoner*) e delle macchine che ne derivano, in un unico file HTML autosufficiente.
 Parte della serie **OFFICINA DEGLI ENIGMI** – Machina N° 018 – VERSIONE 1.0.
 
-Pensato per studenti di scuola media e superiore: storia, meccanismo interno animato, uso pratico, esercizi e uso libero.
+Storia, meccanismo interno animato, uso pratico, esercizi e uso libero.
+
+[Puoi usarlo qui](https://tagtthespellcaster.github.io/Machina-Leibniziana/)
 
 ## Contenuto
 
